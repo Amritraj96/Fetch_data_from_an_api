@@ -1,0 +1,133 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1c;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* Controls (Search and Sort) */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.search-wrapper {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+}
+
+input {
+    background-color: #1a1a1c;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    color: white;
+    font-size: 16px;
+    width: 100%;
+    max-width: 300px;
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #bbb;
+}
+
+button {
+    background-color: #1a1a1c;
+    border: 1px solid #ddd;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1px solid #333;
+    height: 80px; 
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+/* Specific Column Styling */
+.logo-cell {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    min-width: 150px;
+}
+
+.logo-cell img {
+    width: 30px;
+    height: 30px;
+}
+
+.symbol {
+    text-transform: uppercase;
+    text-align: left;
+}
+
+/* Money Columns */
+.price, .volume, .mkt-cap {
+    text-align: right;
+}
+
+/* Percentage Change Colors */
+.percentage {
+    text-align: center;
+    font-weight: bold;
+}
+
+.positive {
+    color: #0ecb81; 
+}
+
+.negative {
+    color: #f6465d;
+}
+
+@media (max-width: 768px) {
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    td {
+        font-size: 14px;
+        padding: 5px;
+    }
+}
